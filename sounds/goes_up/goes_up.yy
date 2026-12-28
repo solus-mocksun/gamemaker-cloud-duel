@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"goes_up",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.888163,
+  "exportDir":"",
+  "name":"goes_up",
+  "parent":{
+    "name":"SOLUS_ACTION(NEW)",
+    "path":"SOLUS_ACTION(NEW).yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"goes_up.mp3",
+  "volume":1.0,
+}

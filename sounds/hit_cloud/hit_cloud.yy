@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"hit_cloud",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.757551,
+  "exportDir":"",
+  "name":"hit_cloud",
+  "parent":{
+    "name":"SOLUS_ACTION(NEW)",
+    "path":"SOLUS_ACTION(NEW).yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"hit_cloud.mp3",
+  "volume":1.0,
+}
